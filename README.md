@@ -1,7 +1,6 @@
 # Code release
 
-Analysis code for "Data-driven quality control for electrodeposited ZnO gas sensor manufacturing: baseline
-resistance and process settings outperform SEM image models".
+Analysis code for "Data-driven quality control of electrodeposited ZnO gas sensors through electrical screening and process-informed test prioritisation".
 
 ## Data layout
 
