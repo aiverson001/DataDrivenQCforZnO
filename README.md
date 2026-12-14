@@ -3,6 +3,7 @@
 Analysis code for "Data-driven quality control of electrodeposited ZnO gas sensors through electrical screening and process-informed test prioritisation".
 
 ## Data layout
+`sensor_metrics.xlsx` includes preliminary sensor metrics and labels for later study, set a copy aside for reference if you wanted to generate your own.
 
 Scripts find their data relative to their own folder. Place these next to the scripts:
 
